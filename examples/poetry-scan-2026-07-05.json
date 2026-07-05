@@ -1,0 +1,253 @@
+{
+  "repo": "python-poetry/poetry",
+  "prs_scanned": 100,
+  "agent_authored": 10,
+  "agent_breakdown": {
+    "Copilot": 10
+  },
+  "trust_debt_flagged": 8,
+  "flagged_prs": [
+    {
+      "number": 10944,
+      "title": "fix(solver): prune sibling deps disjoint with override marker context",
+      "url": "https://github.com/python-poetry/poetry/pull/10944",
+      "agent": "Copilot",
+      "linked_issue": 5506,
+      "test_files_changed": true,
+      "ai_summarized": false,
+      "trust_debt_signals": [
+        "reviewer_hedged:\"looks plausible\""
+      ],
+      "trust_debt": true
+    },
+    {
+      "number": 10943,
+      "title": "avoid spurious empty-constraint conflict with duplicates across extras",
+      "url": "https://github.com/python-poetry/poetry/pull/10943",
+      "agent": "Copilot",
+      "linked_issue": 10447,
+      "test_files_changed": true,
+      "ai_summarized": false,
+      "trust_debt_signals": [
+        "reviewer_hedged:\"I think\""
+      ],
+      "trust_debt": true
+    },
+    {
+      "number": 10806,
+      "title": "fix: seek to range_start in lazy_wheel _ensure_downloaded",
+      "url": "https://github.com/python-poetry/poetry/pull/10806",
+      "agent": "Copilot",
+      "linked_issue": null,
+      "test_files_changed": true,
+      "ai_summarized": true,
+      "trust_debt_signals": [
+        "checklist_says_no_tests_but_diff_has_them",
+        "unfilled_template_placeholder"
+      ],
+      "trust_debt": true
+    },
+    {
+      "number": 10803,
+      "title": "fix: respect verify=False in authenticator requests",
+      "url": "https://github.com/python-poetry/poetry/pull/10803",
+      "agent": "Copilot",
+      "linked_issue": null,
+      "test_files_changed": true,
+      "ai_summarized": true,
+      "trust_debt_signals": [
+        "checklist_says_no_tests_but_diff_has_them",
+        "unfilled_template_placeholder"
+      ],
+      "trust_debt": true
+    },
+    {
+      "number": 10802,
+      "title": "fix: abort publish when build command fails",
+      "url": "https://github.com/python-poetry/poetry/pull/10802",
+      "agent": "Copilot",
+      "linked_issue": null,
+      "test_files_changed": true,
+      "ai_summarized": true,
+      "trust_debt_signals": [
+        "checklist_says_no_tests_but_diff_has_them",
+        "unfilled_template_placeholder"
+      ],
+      "trust_debt": true
+    },
+    {
+      "number": 10807,
+      "title": "fix: use row.append instead of row[2] in debug resolve command",
+      "url": "https://github.com/python-poetry/poetry/pull/10807",
+      "agent": "Copilot",
+      "linked_issue": null,
+      "test_files_changed": true,
+      "ai_summarized": true,
+      "trust_debt_signals": [
+        "checklist_says_no_tests_but_diff_has_them",
+        "unfilled_template_placeholder"
+      ],
+      "trust_debt": true
+    },
+    {
+      "number": 10810,
+      "title": "fix: use removesuffix instead of rstrip for suffix stripping",
+      "url": "https://github.com/python-poetry/poetry/pull/10810",
+      "agent": "Copilot",
+      "linked_issue": null,
+      "test_files_changed": true,
+      "ai_summarized": true,
+      "trust_debt_signals": [
+        "reviewer_hedged:\"I think\""
+      ],
+      "trust_debt": true
+    },
+    {
+      "number": 10805,
+      "title": "fix: reset Indicator.CONTEXT on exception with try/finally",
+      "url": "https://github.com/python-poetry/poetry/pull/10805",
+      "agent": "Copilot",
+      "linked_issue": null,
+      "test_files_changed": true,
+      "ai_summarized": true,
+      "trust_debt_signals": [
+        "checklist_says_no_tests_but_diff_has_them",
+        "unfilled_template_placeholder"
+      ],
+      "trust_debt": true
+    }
+  ],
+  "all_agent_prs": [
+    {
+      "number": 10944,
+      "title": "fix(solver): prune sibling deps disjoint with override marker context",
+      "url": "https://github.com/python-poetry/poetry/pull/10944",
+      "agent": "Copilot",
+      "linked_issue": 5506,
+      "test_files_changed": true,
+      "ai_summarized": false,
+      "trust_debt_signals": [
+        "reviewer_hedged:\"looks plausible\""
+      ],
+      "trust_debt": true
+    },
+    {
+      "number": 10943,
+      "title": "avoid spurious empty-constraint conflict with duplicates across extras",
+      "url": "https://github.com/python-poetry/poetry/pull/10943",
+      "agent": "Copilot",
+      "linked_issue": 10447,
+      "test_files_changed": true,
+      "ai_summarized": false,
+      "trust_debt_signals": [
+        "reviewer_hedged:\"I think\""
+      ],
+      "trust_debt": true
+    },
+    {
+      "number": 10801,
+      "title": "fix: retry upload after package registration instead of raising",
+      "url": "https://github.com/python-poetry/poetry/pull/10801",
+      "agent": "Copilot",
+      "linked_issue": null,
+      "test_files_changed": true,
+      "ai_summarized": true,
+      "trust_debt_signals": [],
+      "trust_debt": false
+    },
+    {
+      "number": 10800,
+      "title": "fix: close ZipFile in _prefetch_metadata with context manager",
+      "url": "https://github.com/python-poetry/poetry/pull/10800",
+      "agent": "Copilot",
+      "linked_issue": null,
+      "test_files_changed": true,
+      "ai_summarized": true,
+      "trust_debt_signals": [],
+      "trust_debt": false
+    },
+    {
+      "number": 10806,
+      "title": "fix: seek to range_start in lazy_wheel _ensure_downloaded",
+      "url": "https://github.com/python-poetry/poetry/pull/10806",
+      "agent": "Copilot",
+      "linked_issue": null,
+      "test_files_changed": true,
+      "ai_summarized": true,
+      "trust_debt_signals": [
+        "checklist_says_no_tests_but_diff_has_them",
+        "unfilled_template_placeholder"
+      ],
+      "trust_debt": true
+    },
+    {
+      "number": 10803,
+      "title": "fix: respect verify=False in authenticator requests",
+      "url": "https://github.com/python-poetry/poetry/pull/10803",
+      "agent": "Copilot",
+      "linked_issue": null,
+      "test_files_changed": true,
+      "ai_summarized": true,
+      "trust_debt_signals": [
+        "checklist_says_no_tests_but_diff_has_them",
+        "unfilled_template_placeholder"
+      ],
+      "trust_debt": true
+    },
+    {
+      "number": 10802,
+      "title": "fix: abort publish when build command fails",
+      "url": "https://github.com/python-poetry/poetry/pull/10802",
+      "agent": "Copilot",
+      "linked_issue": null,
+      "test_files_changed": true,
+      "ai_summarized": true,
+      "trust_debt_signals": [
+        "checklist_says_no_tests_but_diff_has_them",
+        "unfilled_template_placeholder"
+      ],
+      "trust_debt": true
+    },
+    {
+      "number": 10807,
+      "title": "fix: use row.append instead of row[2] in debug resolve command",
+      "url": "https://github.com/python-poetry/poetry/pull/10807",
+      "agent": "Copilot",
+      "linked_issue": null,
+      "test_files_changed": true,
+      "ai_summarized": true,
+      "trust_debt_signals": [
+        "checklist_says_no_tests_but_diff_has_them",
+        "unfilled_template_placeholder"
+      ],
+      "trust_debt": true
+    },
+    {
+      "number": 10810,
+      "title": "fix: use removesuffix instead of rstrip for suffix stripping",
+      "url": "https://github.com/python-poetry/poetry/pull/10810",
+      "agent": "Copilot",
+      "linked_issue": null,
+      "test_files_changed": true,
+      "ai_summarized": true,
+      "trust_debt_signals": [
+        "reviewer_hedged:\"I think\""
+      ],
+      "trust_debt": true
+    },
+    {
+      "number": 10805,
+      "title": "fix: reset Indicator.CONTEXT on exception with try/finally",
+      "url": "https://github.com/python-poetry/poetry/pull/10805",
+      "agent": "Copilot",
+      "linked_issue": null,
+      "test_files_changed": true,
+      "ai_summarized": true,
+      "trust_debt_signals": [
+        "checklist_says_no_tests_but_diff_has_them",
+        "unfilled_template_placeholder"
+      ],
+      "trust_debt": true
+    }
+  ]
+}

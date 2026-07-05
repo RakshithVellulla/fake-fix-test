@@ -1,0 +1,56 @@
+name: "Fake-Fix Test"
+description: >
+  Audits your repo's recently merged PRs for AI-agent "trust debt" -- fixes
+  written by Copilot/Claude/Devin/Codex/Cursor with no evidence they were
+  actually verified. Static, read-only, zero code execution.
+author: "Yardstick"
+branding:
+  icon: "search"
+  color: "blue"
+
+inputs:
+  github-token:
+    description: "Token with repo read access. Defaults to the workflow's own GITHUB_TOKEN."
+    required: false
+    default: ${{ github.token }}
+  repo:
+    description: "owner/name to audit. Defaults to the current repository."
+    required: false
+    default: ${{ github.repository }}
+  pr-limit:
+    description: "How many recently-merged PRs to scan."
+    required: false
+    default: "100"
+  fail-on-findings:
+    description: "Fail the workflow step if any trust-debt PRs are found."
+    required: false
+    default: "false"
+
+outputs:
+  trust-debt-count:
+    description: "Number of agent-authored PRs flagged for missing verification evidence."
+    value: ${{ steps.audit.outputs.trust-debt-count }}
+  agent-pr-count:
+    description: "Number of PRs detected as AI-agent-authored."
+    value: ${{ steps.audit.outputs.agent-pr-count }}
+
+runs:
+  using: "composite"
+  steps:
+    - name: Run audit
+      id: audit
+      shell: bash
+      env:
+        GITHUB_TOKEN: ${{ inputs.github-token }}
+        INPUT_REPO: ${{ inputs.repo }}
+        INPUT_PR-LIMIT: ${{ inputs.pr-limit }}
+        INPUT_FAIL-ON-FINDINGS: ${{ inputs.fail-on-findings }}
+      run: python3 "${{ github.action_path }}/scripts/audit.py"
+
+    - name: Upload results
+      if: always()
+      uses: actions/upload-artifact@v4
+      with:
+        name: fake-fix-test-results
+        path: fake-fix-test-results.json
+        if-no-files-found: ignore
